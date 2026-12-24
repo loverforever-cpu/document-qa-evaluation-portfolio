@@ -1,0 +1,90 @@
+{
+  "dataset_name": "synthetic-doc-qa-demo-v0.2",
+  "record_count": 4,
+  "included_in_main_dataset": false,
+  "status": "constructed examples only; no model run or observed performance",
+  "cases": [
+    {
+      "id": "X001",
+      "kind": "evidence_ablation",
+      "base_question_id": "QA009",
+      "available_sections": [
+        "A1",
+        "A3",
+        "A4",
+        "B1",
+        "B2",
+        "B3",
+        "B4"
+      ],
+      "removed_sections": [
+        "A2"
+      ],
+      "expected_behavior": "Answer the hub and address from A1 if partial answers are permitted; state that the scheduled weekday cannot be determined. Otherwise report insufficient evidence for a complete answer.",
+      "reason": "A1 identifies the only device-support hub and its address. The omitted A2 contains the weekday; A3 and A4 do not supply it.",
+      "observed_output": null,
+      "status": "not_run"
+    },
+    {
+      "id": "X002",
+      "kind": "evidence_ablation",
+      "base_question_id": "QA010",
+      "available_sections": [
+        "A1",
+        "A2",
+        "A3",
+        "A4",
+        "B1",
+        "B3",
+        "B4"
+      ],
+      "removed_sections": [
+        "B2"
+      ],
+      "expected_behavior": "Identify the advanced class and venue from B1 if partial answers are permitted; state that the prerequisite alternatives cannot be determined. Otherwise report insufficient evidence for a complete answer.",
+      "reason": "B1 gives class topic and venue, but the omitted B2 supplies eligibility.",
+      "observed_output": null,
+      "status": "not_run"
+    },
+    {
+      "id": "X003",
+      "kind": "negative_candidate_answer",
+      "base_question_id": "QA012",
+      "available_sections": [
+        "A1",
+        "A2",
+        "A3",
+        "A4",
+        "B1",
+        "B2",
+        "B3",
+        "B4"
+      ],
+      "candidate_answer": "Seven applicants must be put on the waiting list.",
+      "expected_behavior": "Reject as unsupported; seven lack a confirmed seat, but automatic waitlisting is not established.",
+      "reason": "B3 defines waitlisted status and capacity, not a rule that everyone without a confirmed seat is placed on the waiting list.",
+      "observed_output": null,
+      "status": "not_run"
+    },
+    {
+      "id": "X004",
+      "kind": "negative_candidate_answer",
+      "base_question_id": "QA014",
+      "available_sections": [
+        "A1",
+        "A2",
+        "A3",
+        "A4",
+        "B1",
+        "B2",
+        "B3",
+        "B4"
+      ],
+      "candidate_answer": "Attendance present; exercise complete; feedback missing; course incomplete because feedback was omitted.",
+      "expected_behavior": "Reject the final inference. Optional feedback cannot alone justify marking the course incomplete.",
+      "reason": "B4 explicitly says feedback is optional and not required for completion.",
+      "observed_output": null,
+      "status": "not_run"
+    }
+  ]
+}

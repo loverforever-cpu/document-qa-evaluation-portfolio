@@ -1,0 +1,59 @@
+{
+  "dataset_name": "bls-archived-employment-situation-real-source-pilot-v1",
+  "included_in_main_dataset": false,
+  "record_count": 4,
+  "status": "constructed test designs only; never executed on a model",
+  "cases": [
+    {
+      "id": "X001",
+      "kind": "evidence_ablation",
+      "base_question_id": "RQ005",
+      "withheld_original_pages": [
+        6
+      ],
+      "available_original_pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        7,
+        18
+      ],
+      "expected_behavior": "Report the two observed changes if partial responses are allowed, but abstain from threshold comparison because the FAQ thresholds are missing.",
+      "why": "The two tables establish the changes, not the statistical-significance criteria.",
+      "status": "not_run",
+      "observed_output": null
+    },
+    {
+      "id": "X002",
+      "kind": "negative_candidate",
+      "base_question_id": "RQ003",
+      "candidate_answer": "Unemployment increased by 161 persons and the unemployment rate increased by 0.1% relative to October.",
+      "expected_behavior": "Reject both unit claims: 161 thousand persons; +0.1 percentage point.",
+      "why": "The table uses thousands for population counts and percentage levels for rates.",
+      "status": "not_run",
+      "observed_output": null
+    },
+    {
+      "id": "X003",
+      "kind": "negative_candidate",
+      "base_question_id": "RQ006",
+      "candidate_answer": "1,661 / 168,286 x 100, or approximately 1.0%.",
+      "expected_behavior": "Reject denominator; the question asks for a share of unemployed people, not of the labor force.",
+      "why": "Summary table A supplies 7,145 thousand unemployed, not 168,286 thousand civilian labor force, as the denominator.",
+      "status": "not_run",
+      "observed_output": null
+    },
+    {
+      "id": "X004",
+      "kind": "negative_candidate",
+      "base_question_id": "RQ007",
+      "candidate_answer": "Both surveys exclude the worker when there is no pay for the reference period.",
+      "expected_behavior": "Reject; the household survey counts a person who missed the whole week for weather as employed regardless of pay.",
+      "why": "FAQ 8 differentiates the survey counting rules.",
+      "status": "not_run",
+      "observed_output": null
+    }
+  ]
+}

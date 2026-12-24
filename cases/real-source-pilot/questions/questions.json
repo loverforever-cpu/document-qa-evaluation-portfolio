@@ -1,0 +1,44 @@
+{
+  "dataset_name": "bls-archived-employment-situation-real-source-pilot-v1",
+  "allowed_original_pdf_physical_pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    18
+  ],
+  "record_count": 7,
+  "items": [
+    {
+      "id": "RQ001",
+      "question": "In no more than three sentences, summarize the November 2024 labor-market headline, the reported job changes in health care, leisure and hospitality, government, social assistance and retail trade, and the reason for the increase in transportation equipment manufacturing."
+    },
+    {
+      "id": "RQ002",
+      "question": "Which two geographic outlying areas does the note below Table A-7 explicitly name as examples in its definition of the native-born population?"
+    },
+    {
+      "id": "RQ003",
+      "question": "Using seasonally adjusted Summary table A, compare the number of unemployed people and the overall unemployment rate in October and November 2024. Report both months and the change for each, with units."
+    },
+    {
+      "id": "RQ004",
+      "question": "For all employees on private nonfarm payrolls, what were average hourly earnings in November 2024, the over-the-month increase in dollars and percent, and the change over the preceding 12 months?"
+    },
+    {
+      "id": "RQ005",
+      "question": "Using the November 2024 release's seasonally adjusted figures, compare the October-to-November household-survey change in employed persons with the establishment-survey change in total nonfarm payroll jobs. Using FAQ 1, report each survey's approximate threshold for a statistically significant month-to-month employment change and identify which observed change reaches its respective threshold in absolute magnitude."
+    },
+    {
+      "id": "RQ006",
+      "question": "Using only the November 2024 values shown in seasonally adjusted Summary table A, calculate the percentage of unemployed people whose unemployment duration was 27 weeks and over. Round to one decimal place and show the numerator and denominator. Treat the result as an approximation from the displayed estimates."
+    },
+    {
+      "id": "RQ007",
+      "question": "An employee still has a job but misses the entire household-survey reference week because of unusually severe weather and receives no pay for the entire relevant establishment-survey reference pay period. In a second case, everything is the same except the employee receives one hour of pay during that pay period. How would each survey count the employee in each case, and does the FAQ say the aggregate payroll employment effect of extreme weather can be quantified precisely?"
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "dataset_name": "synthetic-doc-qa-demo-v0.2",
+  "record_count": 14,
+  "items": [
+    {
+      "id": "QA001",
+      "question": "In two sentences, summarize the purpose of Meridian's pilot, how the hubs serve readers, and how staff track its results."
+    },
+    {
+      "id": "QA002",
+      "question": "Summarize the Lumen workshop's learning goal and how facilitators evaluate participation and practical work. Explain the role of feedback."
+    },
+    {
+      "id": "QA003",
+      "question": "What is the street address and town of Meridian's North Hub?"
+    },
+    {
+      "id": "QA004",
+      "question": "Where is the Lumen advanced class held? Provide the room, street address and town."
+    },
+    {
+      "id": "QA005",
+      "question": "How do the North and South Hub opening schedules differ?"
+    },
+    {
+      "id": "QA006",
+      "question": "Compare the duration and subject matter of the two Lumen classes."
+    },
+    {
+      "id": "QA007",
+      "question": "On what dates does the Meridian pilot start and end?"
+    },
+    {
+      "id": "QA008",
+      "question": "On what date did Lumen send its first confirmation emails?"
+    },
+    {
+      "id": "QA009",
+      "question": "A visitor wants to use Meridian's device support and meet the van on the same visit. Which site, address and scheduled weekday should the visitor choose?"
+    },
+    {
+      "id": "QA010",
+      "question": "An applicant wants the spreadsheet-formula class. What prerequisite alternatives must they satisfy, and where will the class take place?"
+    },
+    {
+      "id": "QA011",
+      "question": "With no extra North Hub trip, what is the minimum number of first-week book requests that must wait until the next visit if the van is filled to capacity?"
+    },
+    {
+      "id": "QA012",
+      "question": "If 19 eligible applicants seek advanced-class seats before any have been assigned, how many cannot receive a confirmed seat in the initial allocation, assuming every available seat is assigned and nobody withdraws?"
+    },
+    {
+      "id": "QA013",
+      "question": "At closing, a reserved book is still at a Meridian pickup hub and has never been checked out. Under Meridian's reporting, which category should staff record it in, and why is it not an overdue loan?"
+    },
+    {
+      "id": "QA014",
+      "question": "Mei attended a Lumen class and completed the practical exercise without assistance, but submitted no feedback. How should facilitators record the three measures, and would missing feedback alone justify marking her course incomplete?"
+    }
+  ]
+}

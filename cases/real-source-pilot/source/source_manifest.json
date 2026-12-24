@@ -1,0 +1,28 @@
+{
+  "document_id": "BLS-EMPSIT-2024-11-USDL-24-2477",
+  "publisher": "U.S. Bureau of Labor Statistics (BLS), U.S. Department of Labor",
+  "title": "The Employment Situation - November 2024",
+  "release_number": "USDL-24-2477",
+  "release_date": "2024-12-06",
+  "release_time": "08:30 ET",
+  "original_pdf_url": "https://www.bls.gov/news.release/archives/empsit_12062024.pdf",
+  "copyright_policy_url": "https://www.bls.gov/bls/linksite.htm",
+  "copyright_status": "BLS public-domain material, subject to exceptions for previously copyrighted photographs/illustrations; attribution provided; no source emblem used as branding.",
+  "original_pdf_physical_page_count": 39,
+  "allowed_original_pdf_physical_pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    18
+  ],
+  "page_numbering": "1-based physical positions in the 39-page archived PDF, not printed page labels or a renumbered excerpt. Page 18 is Table A-7.",
+  "provenance": "Official BLS archived release opened online; all eight in-scope pages visually inspected in rendered original PDF and cross-checked with extracted text. This is the as-published December 6 vintage, not current revised economic data.",
+  "original_pdf_bundled": false,
+  "direct_download_status": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)>",
+  "original_pdf_sha256": null,
+  "offline_limitation": "Official URL and exact page/table/row/column references provided instead of unavailable validated PDF bytes. No reconstructed or substituted source document."
+}

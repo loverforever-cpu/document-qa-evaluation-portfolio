@@ -1,0 +1,108 @@
+{
+  "dataset_name": "bls-archived-employment-situation-real-source-pilot-v1",
+  "status": "pending_owner_review",
+  "reviewer": null,
+  "prior_gold_exposure": null,
+  "owner_started_at": null,
+  "owner_finished_at": null,
+  "actual_owner_minutes": {
+    "reading_and_setup": null,
+    "answering_and_citations": null,
+    "review_and_adjudication": null,
+    "correction_and_export": null,
+    "total": null
+  },
+  "items": [
+    {
+      "id": "RQ001",
+      "blind_response": null,
+      "blind_supporting_locations": null,
+      "uncertainties": null,
+      "semantic_verdict": null,
+      "grounding_verdict": null,
+      "format_verdict": null,
+      "category_verdict": null,
+      "overall_verdict": null,
+      "notes": null,
+      "actual_minutes": null
+    },
+    {
+      "id": "RQ002",
+      "blind_response": null,
+      "blind_supporting_locations": null,
+      "uncertainties": null,
+      "semantic_verdict": null,
+      "grounding_verdict": null,
+      "format_verdict": null,
+      "category_verdict": null,
+      "overall_verdict": null,
+      "notes": null,
+      "actual_minutes": null
+    },
+    {
+      "id": "RQ003",
+      "blind_response": null,
+      "blind_supporting_locations": null,
+      "uncertainties": null,
+      "semantic_verdict": null,
+      "grounding_verdict": null,
+      "format_verdict": null,
+      "category_verdict": null,
+      "overall_verdict": null,
+      "notes": null,
+      "actual_minutes": null
+    },
+    {
+      "id": "RQ004",
+      "blind_response": null,
+      "blind_supporting_locations": null,
+      "uncertainties": null,
+      "semantic_verdict": null,
+      "grounding_verdict": null,
+      "format_verdict": null,
+      "category_verdict": null,
+      "overall_verdict": null,
+      "notes": null,
+      "actual_minutes": null
+    },
+    {
+      "id": "RQ005",
+      "blind_response": null,
+      "blind_supporting_locations": null,
+      "uncertainties": null,
+      "semantic_verdict": null,
+      "grounding_verdict": null,
+      "format_verdict": null,
+      "category_verdict": null,
+      "overall_verdict": null,
+      "notes": null,
+      "actual_minutes": null
+    },
+    {
+      "id": "RQ006",
+      "blind_response": null,
+      "blind_supporting_locations": null,
+      "uncertainties": null,
+      "semantic_verdict": null,
+      "grounding_verdict": null,
+      "format_verdict": null,
+      "category_verdict": null,
+      "overall_verdict": null,
+      "notes": null,
+      "actual_minutes": null
+    },
+    {
+      "id": "RQ007",
+      "blind_response": null,
+      "blind_supporting_locations": null,
+      "uncertainties": null,
+      "semantic_verdict": null,
+      "grounding_verdict": null,
+      "format_verdict": null,
+      "category_verdict": null,
+      "overall_verdict": null,
+      "notes": null,
+      "actual_minutes": null
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "agent_work_start_utc": "2026-12-24T13:59:15+00:00",
+  "package_preparation_end_utc": "2026-12-24T14:04:33.262094+00:00",
+  "elapsed_agent_work_window_seconds": 318.3,
+  "meaning": "Observed wall-clock window from first recorded agent start to pre-packaging timestamp; includes tool waits and research, excludes final ZIP write/verification. Not human work time. No per-stage actual human timing claimed.",
+  "actual_owner_labor_minutes": null,
+  "owner_review_status": "pending"
+}

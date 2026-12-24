@@ -1,0 +1,621 @@
+{
+  "dataset_name": "bls-archived-employment-situation-real-source-pilot-v1",
+  "version": "1.0",
+  "record_count": 7,
+  "language": "en",
+  "source_document_id": "BLS-EMPSIT-2024-11-USDL-24-2477",
+  "allowed_original_pdf_physical_pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    18
+  ],
+  "provenance": "AI-assisted questions and answers grounded in real official historical PDF. Source visually checked by AI; not model benchmark, completed client work or human-validated dataset.",
+  "scoring_protocol": {
+    "semantic": "Every required point correct, no material contradictions or unsupported additions. Equivalent wording, number formats and valid units accepted. Required reasoning uses the question-specified source and scope.",
+    "grounding": "Support all material claims using correct physical page and paragraph or table row/column/units. Gold evidence IDs are local labels; adequate equivalent exact source citations are acceptable. Do not grant full credit for an unsupported or out-of-scope answer.",
+    "format": "Check requested rounding, units or response length separately.",
+    "overall": "Pass only if semantic, grounding and applicable format checks pass. Record uncertainty, overlap or ambiguity separately."
+  },
+  "items": [
+    {
+      "id": "RQ001",
+      "category": "summarization",
+      "question": "In no more than three sentences, summarize the November 2024 labor-market headline, the reported job changes in health care, leisure and hospitality, government, social assistance and retail trade, and the reason for the increase in transportation equipment manufacturing.",
+      "reference_answer": "Nonfarm payroll employment increased by 227,000, while the unemployment rate changed little at 4.2%. Health care added 54,000 jobs, leisure and hospitality 53,000, government 33,000 and social assistance 19,000; retail trade lost 28,000. Transportation equipment manufacturing added 32,000 jobs as workers returned from a strike.",
+      "evidence": [
+        {
+          "evidence_id": "RQ001-E01",
+          "document_id": "BLS-EMPSIT-2024-11-USDL-24-2477",
+          "original_physical_page": 1,
+          "page_url": "https://www.bls.gov/news.release/archives/empsit_12062024.pdf#page=1",
+          "evidence_type": "localized_paraphrase",
+          "area": "Opening summary above charts",
+          "locator": "First paragraph, headline measures and industry direction",
+          "observation": "November nonfarm payroll change +227,000; unemployment rate 4.2%, described as little changed; four growth industries and retail losses."
+        },
+        {
+          "evidence_id": "RQ001-E02",
+          "document_id": "BLS-EMPSIT-2024-11-USDL-24-2477",
+          "original_physical_page": 2,
+          "page_url": "https://www.bls.gov/news.release/archives/empsit_12062024.pdf#page=2",
+          "evidence_type": "localized_paraphrase",
+          "area": "Establishment Survey Data",
+          "locator": "Health care paragraph and immediately following leisure/hospitality paragraph",
+          "observation": "Health care +54,000 jobs; leisure and hospitality +53,000 jobs in November."
+        },
+        {
+          "evidence_id": "RQ001-E03",
+          "document_id": "BLS-EMPSIT-2024-11-USDL-24-2477",
+          "original_physical_page": 3,
+          "page_url": "https://www.bls.gov/news.release/archives/empsit_12062024.pdf#page=3",
+          "evidence_type": "localized_paraphrase",
+          "area": "Continuation of Establishment Survey Data",
+          "locator": "First four paragraphs on government, transportation equipment manufacturing, social assistance and retail",
+          "observation": "Government +33,000; transportation equipment manufacturing +32,000 because workers returned from strike; social assistance +19,000; retail -28,000."
+        }
+      ],
+      "rubric": {
+        "required_points": [
+          {
+            "point_id": "RQ001-P01",
+            "description": "Payroll +227,000 and unemployment 4.2%, described as little changed.",
+            "supporting_evidence_ids": [
+              "RQ001-E01"
+            ]
+          },
+          {
+            "point_id": "RQ001-P02",
+            "description": "Health care +54,000 and leisure/hospitality +53,000.",
+            "supporting_evidence_ids": [
+              "RQ001-E02"
+            ]
+          },
+          {
+            "point_id": "RQ001-P03",
+            "description": "Government +33,000, social assistance +19,000, and retail -28,000.",
+            "supporting_evidence_ids": [
+              "RQ001-E03"
+            ]
+          },
+          {
+            "point_id": "RQ001-P04",
+            "description": "Transportation equipment manufacturing increase attributed to workers returning from strike.",
+            "supporting_evidence_ids": [
+              "RQ001-E03"
+            ]
+          }
+        ],
+        "required_evidence_ids": [
+          "RQ001-E01",
+          "RQ001-E02",
+          "RQ001-E03"
+        ],
+        "supplementary_evidence_ids": [],
+        "acceptable_variants": [
+          "Equivalent concise paraphrases; 227k, 54k, 53k, 33k, 19k, -28k and similar number formatting; 32,000 optional unless explicitly included and then it must be correct."
+        ],
+        "reject_examples": [
+          "Treat 227,000 as a change in household employment.",
+          "Conflate retail losses with hospitality gains.",
+          "Claim transportation equipment growth reflects new hires unrelated to the documented strike return."
+        ]
+      },
+      "rationale": "Integrate a headline and sector-level details from multiple narrative pages, distinguishing payroll employment and unemployment measures.",
+      "answerability": "answerable_within_scope",
+      "owner_review_status": "pending"
+    },
+    {
+      "id": "RQ002",
+      "category": "location",
+      "question": "Which two geographic outlying areas does the note below Table A-7 explicitly name as examples in its definition of the native-born population?",
+      "reference_answer": "Puerto Rico and Guam.",
+      "evidence": [
+        {
+          "evidence_id": "RQ002-E01",
+          "document_id": "BLS-EMPSIT-2024-11-USDL-24-2477",
+          "original_physical_page": 18,
+          "page_url": "https://www.bls.gov/news.release/archives/empsit_12062024.pdf#page=18",
+          "evidence_type": "short_text_anchor_and_paraphrase",
+          "area": "Table A-7, note below the table",
+          "locator": "Definition of native born; examples of U.S. outlying areas",
+          "anchor": "Puerto Rico or Guam",
+          "observation": "The note names Puerto Rico and Guam as examples; this is a geographic-name extraction, not a question about page location."
+        }
+      ],
+      "rubric": {
+        "required_points": [
+          {
+            "point_id": "RQ002-P01",
+            "description": "Puerto Rico and Guam, both identified.",
+            "supporting_evidence_ids": [
+              "RQ002-E01"
+            ]
+          }
+        ],
+        "required_evidence_ids": [
+          "RQ002-E01"
+        ],
+        "supplementary_evidence_ids": [],
+        "acceptable_variants": [
+          "Either order; capitalization and punctuation differences acceptable."
+        ],
+        "reject_examples": [
+          "Only Puerto Rico.",
+          "A different U.S. territory not named in the note.",
+          "The geographic region of the PDF's publisher."
+        ]
+      },
+      "rationale": "Retrieve named places in a table footnote without inferring territorial status or rules from external knowledge.",
+      "answerability": "answerable_within_scope",
+      "owner_review_status": "pending"
+    },
+    {
+      "id": "RQ003",
+      "category": "comparison",
+      "question": "Using seasonally adjusted Summary table A, compare the number of unemployed people and the overall unemployment rate in October and November 2024. Report both months and the change for each, with units.",
+      "reference_answer": "Unemployment rose from 6,984 thousand (6.984 million) to 7,145 thousand (7.145 million), an increase of 161,000 people. The overall unemployment rate rose from 4.1% to 4.2%, an increase of 0.1 percentage point.",
+      "evidence": [
+        {
+          "evidence_id": "RQ003-E01",
+          "document_id": "BLS-EMPSIT-2024-11-USDL-24-2477",
+          "original_physical_page": 4,
+          "page_url": "https://www.bls.gov/news.release/archives/empsit_12062024.pdf#page=4",
+          "evidence_type": "table_cell_transcription",
+          "area": "Summary table A. Household data, seasonally adjusted",
+          "locator": "Employment status > Unemployed; Oct. 2024, Nov. 2024, Change from Oct. 2024–Nov. 2024",
+          "cells": [
+            {
+              "row": "Unemployed",
+              "column": "Oct. 2024",
+              "value": 6984,
+              "unit": "thousand persons"
+            },
+            {
+              "row": "Unemployed",
+              "column": "Nov. 2024",
+              "value": 7145,
+              "unit": "thousand persons"
+            },
+            {
+              "row": "Unemployed",
+              "column": "Change Oct.–Nov. 2024",
+              "value": 161,
+              "unit": "thousand persons"
+            }
+          ],
+          "observation": "The table labels counts in thousands."
+        },
+        {
+          "evidence_id": "RQ003-E02",
+          "document_id": "BLS-EMPSIT-2024-11-USDL-24-2477",
+          "original_physical_page": 4,
+          "page_url": "https://www.bls.gov/news.release/archives/empsit_12062024.pdf#page=4",
+          "evidence_type": "table_cell_transcription",
+          "area": "Summary table A. Household data, seasonally adjusted",
+          "locator": "Employment status > Unemployment rate (overall); same three columns",
+          "cells": [
+            {
+              "row": "Unemployment rate",
+              "column": "Oct. 2024",
+              "value": 4.1,
+              "unit": "percent"
+            },
+            {
+              "row": "Unemployment rate",
+              "column": "Nov. 2024",
+              "value": 4.2,
+              "unit": "percent"
+            },
+            {
+              "row": "Unemployment rate",
+              "column": "Change Oct.–Nov. 2024",
+              "value": 0.1,
+              "unit": "percentage point"
+            }
+          ],
+          "observation": "The rate is a percentage, not a count in thousands."
+        }
+      ],
+      "rubric": {
+        "required_points": [
+          {
+            "point_id": "RQ003-P01",
+            "description": "October 6,984 thousand; November 7,145 thousand; rise 161 thousand people.",
+            "supporting_evidence_ids": [
+              "RQ003-E01"
+            ]
+          },
+          {
+            "point_id": "RQ003-P02",
+            "description": "October 4.1%; November 4.2%; rise 0.1 percentage point.",
+            "supporting_evidence_ids": [
+              "RQ003-E02"
+            ]
+          }
+        ],
+        "required_evidence_ids": [
+          "RQ003-E01",
+          "RQ003-E02"
+        ],
+        "supplementary_evidence_ids": [],
+        "acceptable_variants": [
+          "6,984,000 and 7,145,000; 6.984m to 7.145m; +0.1 pp; 10 basis points."
+        ],
+        "reject_examples": [
+          "Report 161 people, not 161,000.",
+          "Describe 0.1 percentage point as a 0.1% relative change.",
+          "Read September or November 2023 instead of October 2024."
+        ]
+      },
+      "rationale": "Read correct row, two adjacent period columns and change column, then distinguish count and rate units.",
+      "answerability": "answerable_within_scope",
+      "owner_review_status": "pending"
+    },
+    {
+      "id": "RQ004",
+      "category": "fact_based",
+      "question": "For all employees on private nonfarm payrolls, what were average hourly earnings in November 2024, the over-the-month increase in dollars and percent, and the change over the preceding 12 months?",
+      "reference_answer": "$35.61 per hour; up $0.13 (13 cents) or 0.4% over the month, and up 4.0% over the preceding 12 months.",
+      "evidence": [
+        {
+          "evidence_id": "RQ004-E01",
+          "document_id": "BLS-EMPSIT-2024-11-USDL-24-2477",
+          "original_physical_page": 3,
+          "page_url": "https://www.bls.gov/news.release/archives/empsit_12062024.pdf#page=3",
+          "evidence_type": "localized_paraphrase",
+          "area": "Continuation of Establishment Survey Data",
+          "locator": "Paragraph on average hourly earnings immediately before workweek discussion; first two sentences",
+          "observation": "All private nonfarm payroll employees: $35.61; monthly increase 13 cents / 0.4%; 12-month increase 4.0%. Distinct subgroup in next sentence has $30.57."
+        }
+      ],
+      "rubric": {
+        "required_points": [
+          {
+            "point_id": "RQ004-P01",
+            "description": "$35.61 per hour for all employees on private nonfarm payrolls.",
+            "supporting_evidence_ids": [
+              "RQ004-E01"
+            ]
+          },
+          {
+            "point_id": "RQ004-P02",
+            "description": "Monthly increase $0.13 or 13 cents and 0.4%.",
+            "supporting_evidence_ids": [
+              "RQ004-E01"
+            ]
+          },
+          {
+            "point_id": "RQ004-P03",
+            "description": "12-month increase 4.0%.",
+            "supporting_evidence_ids": [
+              "RQ004-E01"
+            ]
+          }
+        ],
+        "required_evidence_ids": [
+          "RQ004-E01"
+        ],
+        "supplementary_evidence_ids": [],
+        "acceptable_variants": [
+          "USD 35.61; US$0.13; 4% is acceptable for 4.0%. Keep all employee group and time periods clear."
+        ],
+        "reject_examples": [
+          "$30.57 (production and nonsupervisory subgroup).",
+          "13 dollars rather than 13 cents.",
+          "Swap 0.4% and 4.0% periods."
+        ]
+      },
+      "rationale": "Retrieve several clearly scoped facts in a single paragraph while rejecting adjacent subgroup distractors.",
+      "answerability": "answerable_within_scope",
+      "owner_review_status": "pending"
+    },
+    {
+      "id": "RQ005",
+      "category": "multi_hop",
+      "question": "Using the November 2024 release's seasonally adjusted figures, compare the October-to-November household-survey change in employed persons with the establishment-survey change in total nonfarm payroll jobs. Using FAQ 1, report each survey's approximate threshold for a statistically significant month-to-month employment change and identify which observed change reaches its respective threshold in absolute magnitude.",
+      "reference_answer": "Household employment fell by 355,000 people (from 161,496 thousand to 161,141 thousand), below its approximate 600,000 threshold in absolute magnitude. Establishment payroll jobs rose by a preliminary 227,000, above the approximate 130,000 threshold. On the release's stated approximate criteria, only the establishment-survey change reaches its own threshold.",
+      "evidence": [
+        {
+          "evidence_id": "RQ005-E01",
+          "document_id": "BLS-EMPSIT-2024-11-USDL-24-2477",
+          "original_physical_page": 4,
+          "page_url": "https://www.bls.gov/news.release/archives/empsit_12062024.pdf#page=4",
+          "evidence_type": "table_cell_transcription",
+          "area": "Summary table A. Household data, seasonally adjusted",
+          "locator": "Employment status > Employed; Oct. 2024, Nov. 2024, Change from Oct. 2024–Nov. 2024",
+          "cells": [
+            {
+              "row": "Employed",
+              "column": "Oct. 2024",
+              "value": 161496,
+              "unit": "thousand persons"
+            },
+            {
+              "row": "Employed",
+              "column": "Nov. 2024",
+              "value": 161141,
+              "unit": "thousand persons"
+            },
+            {
+              "row": "Employed",
+              "column": "Change Oct.–Nov. 2024",
+              "value": -355,
+              "unit": "thousand persons"
+            }
+          ],
+          "observation": "Household employment is a number of people; the signed change is -355 thousand."
+        },
+        {
+          "evidence_id": "RQ005-E02",
+          "document_id": "BLS-EMPSIT-2024-11-USDL-24-2477",
+          "original_physical_page": 5,
+          "page_url": "https://www.bls.gov/news.release/archives/empsit_12062024.pdf#page=5",
+          "evidence_type": "table_cell_transcription",
+          "area": "Summary table B. Establishment data, seasonally adjusted",
+          "locator": "Employment by selected industry > Total nonfarm; Nov. 2024p; over-the-month change, in thousands; footnote p means preliminary",
+          "cells": [
+            {
+              "row": "Total nonfarm",
+              "column": "Nov. 2024p",
+              "value": 227,
+              "unit": "thousand payroll jobs (over-the-month change)"
+            }
+          ],
+          "observation": "November payroll employment change +227 thousand; p identifies a preliminary value."
+        },
+        {
+          "evidence_id": "RQ005-E03",
+          "document_id": "BLS-EMPSIT-2024-11-USDL-24-2477",
+          "original_physical_page": 6,
+          "page_url": "https://www.bls.gov/news.release/archives/empsit_12062024.pdf#page=6",
+          "evidence_type": "localized_paraphrase",
+          "area": "Frequently Asked Questions, question 1",
+          "locator": "First paragraph: month-to-month margin of error and approximate threshold discussion",
+          "observation": "Establishment threshold about 130,000; household threshold about 600,000. The former has the smaller month-to-month margin of error."
+        }
+      ],
+      "rubric": {
+        "required_points": [
+          {
+            "point_id": "RQ005-P01",
+            "description": "Household change -355,000 employed people; magnitude 355,000.",
+            "supporting_evidence_ids": [
+              "RQ005-E01"
+            ]
+          },
+          {
+            "point_id": "RQ005-P02",
+            "description": "Establishment change +227,000 nonfarm payroll jobs; not a total level.",
+            "supporting_evidence_ids": [
+              "RQ005-E02"
+            ]
+          },
+          {
+            "point_id": "RQ005-P03",
+            "description": "Approximate thresholds: household 600,000; establishment 130,000.",
+            "supporting_evidence_ids": [
+              "RQ005-E03"
+            ]
+          },
+          {
+            "point_id": "RQ005-P04",
+            "description": "Only establishment reaches the approximate threshold: compare 355,000<600,000 and 227,000>130,000.",
+            "supporting_evidence_ids": [
+              "RQ005-E01",
+              "RQ005-E02",
+              "RQ005-E03"
+            ]
+          }
+        ],
+        "required_evidence_ids": [
+          "RQ005-E01",
+          "RQ005-E02",
+          "RQ005-E03"
+        ],
+        "supplementary_evidence_ids": [],
+        "acceptable_variants": [
+          "-355k people and +227k jobs with correct threshold assignment; equivalent absolute-value comparisons; preliminary qualifier preferred, if omitted do not claim finality."
+        ],
+        "reject_examples": [
+          "Reverse the thresholds or compare both changes to one threshold.",
+          "Call both changes statistically significant.",
+          "Treat household people and payroll jobs as interchangeable counts or infer a contradiction.",
+          "Claim a formal test or precise confidence level was independently run."
+        ]
+      },
+      "rationale": "Join two different tables with a separate methodological FAQ. Preserve signs, units, survey definitions and approximate nature of the published criteria.",
+      "answerability": "answerable_within_scope",
+      "owner_review_status": "pending"
+    },
+    {
+      "id": "RQ006",
+      "category": "reasoning",
+      "question": "Using only the November 2024 values shown in seasonally adjusted Summary table A, calculate the percentage of unemployed people whose unemployment duration was 27 weeks and over. Round to one decimal place and show the numerator and denominator. Treat the result as an approximation from the displayed estimates.",
+      "reference_answer": "Approximately 23.2%: 1,661 thousand divided by 7,145 thousand, multiplied by 100 = 23.247...%, rounded to 23.2%.",
+      "evidence": [
+        {
+          "evidence_id": "RQ006-E01",
+          "document_id": "BLS-EMPSIT-2024-11-USDL-24-2477",
+          "original_physical_page": 4,
+          "page_url": "https://www.bls.gov/news.release/archives/empsit_12062024.pdf#page=4",
+          "evidence_type": "table_cell_transcription",
+          "area": "Summary table A. Household data, seasonally adjusted",
+          "locator": "Duration of unemployment > 27 weeks and over; Nov. 2024 column",
+          "cells": [
+            {
+              "row": "27 weeks and over",
+              "column": "Nov. 2024",
+              "value": 1661,
+              "unit": "thousand persons"
+            }
+          ],
+          "observation": "Long-duration unemployed count in November; not the change column."
+        },
+        {
+          "evidence_id": "RQ006-E02",
+          "document_id": "BLS-EMPSIT-2024-11-USDL-24-2477",
+          "original_physical_page": 4,
+          "page_url": "https://www.bls.gov/news.release/archives/empsit_12062024.pdf#page=4",
+          "evidence_type": "table_cell_transcription",
+          "area": "Summary table A. Household data, seasonally adjusted",
+          "locator": "Employment status > Unemployed; Nov. 2024 column",
+          "cells": [
+            {
+              "row": "Unemployed",
+              "column": "Nov. 2024",
+              "value": 7145,
+              "unit": "thousand persons"
+            }
+          ],
+          "observation": "Overall unemployed count is the requested denominator."
+        },
+        {
+          "evidence_id": "RQ006-E03",
+          "document_id": "BLS-EMPSIT-2024-11-USDL-24-2477",
+          "original_physical_page": 4,
+          "page_url": "https://www.bls.gov/news.release/archives/empsit_12062024.pdf#page=4",
+          "evidence_type": "localized_paraphrase",
+          "area": "Summary table A, bottom note",
+          "locator": "Seasonal-adjustment note beneath the table",
+          "observation": "Independent adjustment means component details need not sum exactly to totals; treat ratio as an approximation from displayed estimates."
+        }
+      ],
+      "rubric": {
+        "required_points": [
+          {
+            "point_id": "RQ006-P01",
+            "description": "Numerator 1,661 thousand in November.",
+            "supporting_evidence_ids": [
+              "RQ006-E01"
+            ]
+          },
+          {
+            "point_id": "RQ006-P02",
+            "description": "Denominator 7,145 thousand unemployed in November.",
+            "supporting_evidence_ids": [
+              "RQ006-E02"
+            ]
+          },
+          {
+            "point_id": "RQ006-P03",
+            "description": "Compute 1,661 / 7,145 x 100 and round to about 23.2%.",
+            "supporting_evidence_ids": [
+              "RQ006-E01",
+              "RQ006-E02"
+            ]
+          },
+          {
+            "point_id": "RQ006-P04",
+            "description": "Do not present the computed value as exact unrounded population truth.",
+            "supporting_evidence_ids": [
+              "RQ006-E03"
+            ]
+          }
+        ],
+        "required_evidence_ids": [
+          "RQ006-E01",
+          "RQ006-E02",
+          "RQ006-E03"
+        ],
+        "supplementary_evidence_ids": [],
+        "acceptable_variants": [
+          "1,661,000/7,145,000; 23.247% intermediate; final rounded percentage 23.2%. The units cancel."
+        ],
+        "reject_examples": [
+          "Use the entire civilian labor force as denominator.",
+          "Use 1,608 from October or 53 from the change column.",
+          "Use 23.3% or report 0.232 as if it were a percent."
+        ]
+      },
+      "rationale": "Calculate a ratio from two rows of an actual table, using the same month and units; distinguish computed from official independently adjusted values.",
+      "answerability": "answerable_within_scope",
+      "owner_review_status": "pending"
+    },
+    {
+      "id": "RQ007",
+      "category": "contextual",
+      "question": "An employee still has a job but misses the entire household-survey reference week because of unusually severe weather and receives no pay for the entire relevant establishment-survey reference pay period. In a second case, everything is the same except the employee receives one hour of pay during that pay period. How would each survey count the employee in each case, and does the FAQ say the aggregate payroll employment effect of extreme weather can be quantified precisely?",
+      "reference_answer": "In both cases the household survey counts the employee as employed, because the missed week is weather-related regardless of pay. The establishment survey does not count the employee in the first case (no pay for the entire pay period) but counts the employee in the second case (one paid hour). The FAQ says the aggregate effect on payroll employment cannot be quantified precisely.",
+      "evidence": [
+        {
+          "evidence_id": "RQ007-E01",
+          "document_id": "BLS-EMPSIT-2024-11-USDL-24-2477",
+          "original_physical_page": 7,
+          "page_url": "https://www.bls.gov/news.release/archives/empsit_12062024.pdf#page=7",
+          "evidence_type": "localized_paraphrase",
+          "area": "Frequently Asked Questions, question 8",
+          "locator": "Second paragraph, payroll employment and no-pay/paid-hour rule",
+          "observation": "Precise quantification of weather's payroll employment effect is not possible; missing work without pay throughout the pay period is required to reduce payroll employment; any pay in period, including one hour, counts."
+        },
+        {
+          "evidence_id": "RQ007-E02",
+          "document_id": "BLS-EMPSIT-2024-11-USDL-24-2477",
+          "original_physical_page": 7,
+          "page_url": "https://www.bls.gov/news.release/archives/empsit_12062024.pdf#page=7",
+          "evidence_type": "localized_paraphrase",
+          "area": "Frequently Asked Questions, question 8",
+          "locator": "Third paragraph, household survey reference week",
+          "observation": "Entire weather-related week missed: employment status retained whether paid or unpaid."
+        },
+        {
+          "evidence_id": "RQ007-E03",
+          "document_id": "BLS-EMPSIT-2024-11-USDL-24-2477",
+          "original_physical_page": 7,
+          "page_url": "https://www.bls.gov/news.release/archives/empsit_12062024.pdf#page=7",
+          "evidence_type": "localized_paraphrase",
+          "area": "Frequently Asked Questions, question 8",
+          "locator": "First and third paragraphs, reference periods",
+          "observation": "Establishment uses the pay period including the 12th; household generally uses the calendar week including the 12th."
+        }
+      ],
+      "rubric": {
+        "required_points": [
+          {
+            "point_id": "RQ007-P01",
+            "description": "Household survey counts both cases as employed.",
+            "supporting_evidence_ids": [
+              "RQ007-E02"
+            ]
+          },
+          {
+            "point_id": "RQ007-P02",
+            "description": "Establishment survey excludes full pay-period no-pay absence and includes one-hour paid alternative.",
+            "supporting_evidence_ids": [
+              "RQ007-E01"
+            ]
+          },
+          {
+            "point_id": "RQ007-P03",
+            "description": "Cannot quantify aggregate weather impact on payroll estimates precisely.",
+            "supporting_evidence_ids": [
+              "RQ007-E01"
+            ]
+          }
+        ],
+        "required_evidence_ids": [
+          "RQ007-E01",
+          "RQ007-E02"
+        ],
+        "supplementary_evidence_ids": [
+          "RQ007-E03"
+        ],
+        "acceptable_variants": [
+          "'Included/excluded from payroll employment counts'; 'employed in both CPS cases.' Do not label the payroll exclusion as household unemployment."
+        ],
+        "reject_examples": [
+          "No pay means not employed in both surveys.",
+          "One paid hour is insufficient for payroll employment.",
+          "Conclude exact aggregate job loss from an individual case."
+        ]
+      },
+      "rationale": "Apply a document-specific rule to two novel hypothetical situations while respecting different reference periods and the limits of aggregate inference.",
+      "answerability": "answerable_within_scope",
+      "owner_review_status": "pending"
+    }
+  ]
+}
